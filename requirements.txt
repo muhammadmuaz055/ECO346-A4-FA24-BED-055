@@ -1,0 +1,8 @@
+geopandas
+pandas
+numpy
+matplotlib
+mapclassify
+pyproj
+shapely
+pyogrio
